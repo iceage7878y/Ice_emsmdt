@@ -1,10 +1,10 @@
 {
-  "version": "1.0.0",
+  "version": "1.1.0",
   "changelog": [
-    "First release of the EMS tablet",
-    "Patients, records, billing and treatment catalogue",
-    "Fleet management, duty roster, staff and payroll",
-    "Phone app for LB Phone or your own phone",
-    "Danish and English language"
+    "Tabs: open several pages, patients and records side by side (max 8)",
+    "Collapsible menu categories",
+    "Click your profile to open My profile, click the logo to go to the overview",
+    "Overview button in the header and the Alt+H shortcut",
+    "All police-only features removed; commands are only /emstablet and emsansaet"
   ]
 }
